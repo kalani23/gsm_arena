@@ -1,9 +1,9 @@
 {
   "status": "running",
-  "brands_checked": 100,
+  "brands_checked": 114,
   "brands_total": 127,
-  "current_brand": "Sony",
-  "new_devices_found": 13,
+  "current_brand": "verykool",
+  "new_devices_found": 18,
   "new_device_urls": [
     "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
     "https://www.gsmarena.com/cubot_a60-15108.php",
@@ -17,7 +17,12 @@
     "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
     "https://www.gsmarena.com/huawei_watch_air-15100.php",
     "https://www.gsmarena.com/itel_vistatab_10-15112.php",
-    "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php"
+    "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+    "https://www.gsmarena.com/tcl_k70_5g-15110.php",
+    "https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
+    "https://www.gsmarena.com/umidigi_a75_pro-15104.php",
+    "https://www.gsmarena.com/umidigi_a75-15102.php",
+    "https://www.gsmarena.com/umidigi_a75s-15103.php"
   ],
   "new_device_names": [
     "Cubot - KingKong 12",
@@ -32,7 +37,12 @@
     "Huawei - Mate 90 Air",
     "Huawei - Watch Air",
     "itel - VistaTab 10",
-    "Motorola - Edge 70 Neo"
+    "Motorola - Edge 70 Neo",
+    "TCL - K70",
+    "Ulefone - Armor 35 Pro",
+    "Umidigi - A75 Pro",
+    "Umidigi - A75",
+    "Umidigi - A75s"
   ],
-  "updated_at": "2026-11-29 04:27 UTC"
+  "updated_at": "2026-11-29 04:29 UTC"
 }
