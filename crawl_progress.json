@@ -1,9 +1,9 @@
 {
   "status": "running",
-  "brands_checked": 45,
+  "brands_checked": 63,
   "brands_total": 127,
-  "current_brand": "Icemobile",
-  "new_devices_found": 11,
+  "current_brand": "Mitac",
+  "new_devices_found": 12,
   "new_device_urls": [
     "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
     "https://www.gsmarena.com/cubot_a60-15108.php",
@@ -15,7 +15,8 @@
     "https://www.gsmarena.com/honor_pad_x10_mini-15094.php",
     "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
     "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
-    "https://www.gsmarena.com/huawei_watch_air-15100.php"
+    "https://www.gsmarena.com/huawei_watch_air-15100.php",
+    "https://www.gsmarena.com/itel_vistatab_10-15112.php"
   ],
   "new_device_names": [
     "Cubot - KingKong 12",
@@ -28,7 +29,8 @@
     "Honor - Pad X10 Mini",
     "Huawei - Mate X8",
     "Huawei - Mate 90 Air",
-    "Huawei - Watch Air"
+    "Huawei - Watch Air",
+    "itel - VistaTab 10"
   ],
-  "updated_at": "2026-11-29 04:13 UTC"
+  "updated_at": "2026-11-29 04:15 UTC"
 }
