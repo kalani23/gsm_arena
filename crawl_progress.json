@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 114,
+  "brands_checked": 120,
   "brands_total": 127,
-  "current_brand": "verykool",
+  "current_brand": "XCute",
   "new_devices_found": 18,
   "new_device_urls": [
     "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
@@ -44,5 +44,5 @@
     "Umidigi - A75",
     "Umidigi - A75s"
   ],
-  "updated_at": "2026-11-29 04:29 UTC"
+  "updated_at": "2026-11-29 04:31 UTC"
 }
