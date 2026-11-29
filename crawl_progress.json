@@ -1,9 +1,9 @@
 {
   "status": "running",
-  "brands_checked": 63,
+  "brands_checked": 77,
   "brands_total": 127,
-  "current_brand": "Mitac",
-  "new_devices_found": 12,
+  "current_brand": "Orange",
+  "new_devices_found": 13,
   "new_device_urls": [
     "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
     "https://www.gsmarena.com/cubot_a60-15108.php",
@@ -16,7 +16,8 @@
     "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
     "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
     "https://www.gsmarena.com/huawei_watch_air-15100.php",
-    "https://www.gsmarena.com/itel_vistatab_10-15112.php"
+    "https://www.gsmarena.com/itel_vistatab_10-15112.php",
+    "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php"
   ],
   "new_device_names": [
     "Cubot - KingKong 12",
@@ -30,7 +31,8 @@
     "Huawei - Mate X8",
     "Huawei - Mate 90 Air",
     "Huawei - Watch Air",
-    "itel - VistaTab 10"
+    "itel - VistaTab 10",
+    "Motorola - Edge 70 Neo"
   ],
-  "updated_at": "2026-11-29 04:15 UTC"
+  "updated_at": "2026-11-29 04:17 UTC"
 }
