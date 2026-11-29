@@ -1,29 +1,8 @@
 {
-  "status": "running",
-  "brands_checked": 120,
+  "status": "complete",
+  "brands_checked": 127,
   "brands_total": 127,
-  "current_brand": "XCute",
-  "new_devices_found": 18,
-  "new_device_urls": [
-    "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
-    "https://www.gsmarena.com/cubot_a60-15108.php",
-    "https://www.gsmarena.com/cubot_g1-15109.php",
-    "https://www.gsmarena.com/honor_choice_t20-15105.php",
-    "https://www.gsmarena.com/honor_700_pro_5g-15069.php",
-    "https://www.gsmarena.com/honor_700_5g-15086.php",
-    "https://www.gsmarena.com/honor_700s_5g-15085.php",
-    "https://www.gsmarena.com/honor_pad_x10_mini-15094.php",
-    "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-    "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
-    "https://www.gsmarena.com/huawei_watch_air-15100.php",
-    "https://www.gsmarena.com/itel_vistatab_10-15112.php",
-    "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-    "https://www.gsmarena.com/tcl_k70_5g-15110.php",
-    "https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
-    "https://www.gsmarena.com/umidigi_a75_pro-15104.php",
-    "https://www.gsmarena.com/umidigi_a75-15102.php",
-    "https://www.gsmarena.com/umidigi_a75s-15103.php"
-  ],
+  "new_devices_found": 19,
   "new_device_names": [
     "Cubot - KingKong 12",
     "Cubot - A60",
@@ -42,7 +21,29 @@
     "Ulefone - Armor 35 Pro",
     "Umidigi - A75 Pro",
     "Umidigi - A75",
-    "Umidigi - A75s"
+    "Umidigi - A75s",
+    "ZTE - Blade A35e"
   ],
-  "updated_at": "2026-11-29 04:31 UTC"
+  "new_device_urls": [
+    "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
+    "https://www.gsmarena.com/cubot_a60-15108.php",
+    "https://www.gsmarena.com/cubot_g1-15109.php",
+    "https://www.gsmarena.com/honor_choice_t20-15105.php",
+    "https://www.gsmarena.com/honor_700_pro_5g-15069.php",
+    "https://www.gsmarena.com/honor_700_5g-15086.php",
+    "https://www.gsmarena.com/honor_700s_5g-15085.php",
+    "https://www.gsmarena.com/honor_pad_x10_mini-15094.php",
+    "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+    "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
+    "https://www.gsmarena.com/huawei_watch_air-15100.php",
+    "https://www.gsmarena.com/itel_vistatab_10-15112.php",
+    "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+    "https://www.gsmarena.com/tcl_k70_5g-15110.php",
+    "https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
+    "https://www.gsmarena.com/umidigi_a75_pro-15104.php",
+    "https://www.gsmarena.com/umidigi_a75-15102.php",
+    "https://www.gsmarena.com/umidigi_a75s-15103.php",
+    "https://www.gsmarena.com/zte_blade_a35e-15111.php"
+  ],
+  "updated_at": "2026-11-29 04:33 UTC"
 }
