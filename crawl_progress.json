@@ -1,33 +1,10 @@
 {
-  "status": "complete",
-  "brands_checked": 127,
+  "status": "running",
+  "brands_checked": 14,
   "brands_total": 127,
-  "new_devices_found": 11,
-  "new_device_names": [
-    "Huawei - Osta O1 Pro",
-    "Huawei - Osta O1 Pro",
-    "itel - City 300",
-    "itel - VistaTab 32",
-    "Lava - Smart 4 Pro",
-    "Oppo - Reno17 Pro (China)",
-    "Oppo - Reno17 (China)",
-    "Oppo - Watch 5",
-    "Sharp - Aquos sense11",
-    "vivo - Y21e",
-    "vivo - Y29t"
-  ],
-  "new_device_urls": [
-    "https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
-    "https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
-    "https://www.gsmarena.com/itel_city_300_5g-15092.php",
-    "https://www.gsmarena.com/itel_vistatab_32-15093.php",
-    "https://www.gsmarena.com/lava_smart_4_pro-15091.php",
-    "https://www.gsmarena.com/oppo_reno17_pro_5g_(china)-15024.php",
-    "https://www.gsmarena.com/oppo_reno17_5g_(china)-15071.php",
-    "https://www.gsmarena.com/oppo_watch_5-15073.php",
-    "https://www.gsmarena.com/sharp_aquos_sense11_5g-15087.php",
-    "https://www.gsmarena.com/vivo_y21e_(2026)-15090.php",
-    "https://www.gsmarena.com/vivo_y29t_5g-15089.php"
-  ],
-  "updated_at": "2026-11-22 04:05 UTC"
+  "current_brand": "BlackBerry",
+  "new_devices_found": 0,
+  "new_device_urls": [],
+  "new_device_names": [],
+  "updated_at": "2026-11-29 04:09 UTC"
 }
