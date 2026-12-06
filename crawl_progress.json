@@ -1,14 +1,16 @@
 {
   "status": "running",
-  "brands_checked": 68,
+  "brands_checked": 87,
   "brands_total": 127,
-  "current_brand": "NEC",
-  "new_devices_found": 1,
+  "current_brand": "Prestigio",
+  "new_devices_found": 2,
   "new_device_urls": [
-    "https://www.gsmarena.com/hmd_rise-15113.php"
+    "https://www.gsmarena.com/hmd_rise-15113.php",
+    "https://www.gsmarena.com/oppo_pad_6_f-15114.php"
   ],
   "new_device_names": [
-    "HMD - Rise"
+    "HMD - Rise",
+    "Oppo - Pad 6 F"
   ],
-  "updated_at": "2026-12-06 04:38 UTC"
+  "updated_at": "2026-12-06 04:45 UTC"
 }
