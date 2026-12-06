@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 56,
+  "brands_checked": 68,
   "brands_total": 127,
-  "current_brand": "Lenovo",
+  "current_brand": "NEC",
   "new_devices_found": 1,
   "new_device_urls": [
     "https://www.gsmarena.com/hmd_rise-15113.php"
@@ -10,5 +10,5 @@
   "new_device_names": [
     "HMD - Rise"
   ],
-  "updated_at": "2026-12-06 04:35 UTC"
+  "updated_at": "2026-12-06 04:38 UTC"
 }
