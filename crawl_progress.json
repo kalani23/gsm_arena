@@ -1,18 +1,21 @@
 {
-  "status": "running",
-  "brands_checked": 114,
+  "status": "complete",
+  "brands_checked": 127,
   "brands_total": 127,
-  "current_brand": "verykool",
-  "new_devices_found": 3,
-  "new_device_urls": [
-    "https://www.gsmarena.com/hmd_rise-15113.php",
-    "https://www.gsmarena.com/oppo_pad_6_f-15114.php",
-    "https://www.gsmarena.com/ulefone_armor_pad_4-15116.php"
-  ],
+  "new_devices_found": 5,
   "new_device_names": [
     "HMD - Rise",
     "Oppo - Pad 6 F",
-    "Ulefone - Armor Pad 4"
+    "Ulefone - Armor Pad 4",
+    "vivo - X500 E",
+    "vivo - X500 E"
   ],
-  "updated_at": "2026-12-06 05:01 UTC"
+  "new_device_urls": [
+    "https://www.gsmarena.com/hmd_rise-15113.php",
+    "https://www.gsmarena.com/oppo_pad_6_f-15114.php",
+    "https://www.gsmarena.com/ulefone_armor_pad_4-15116.php",
+    "https://www.gsmarena.com/vivo_x500_e_5g-15009.php",
+    "https://www.gsmarena.com/vivo_x500_e_5g-15009.php"
+  ],
+  "updated_at": "2026-12-06 05:06 UTC"
 }
