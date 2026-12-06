@@ -1,10 +1,14 @@
 {
   "status": "running",
-  "brands_checked": 12,
+  "brands_checked": 40,
   "brands_total": 127,
-  "current_brand": "BenQ-Siemens",
-  "new_devices_found": 0,
-  "new_device_urls": [],
-  "new_device_names": [],
-  "updated_at": "2026-12-06 04:29 UTC"
+  "current_brand": "HP",
+  "new_devices_found": 1,
+  "new_device_urls": [
+    "https://www.gsmarena.com/hmd_rise-15113.php"
+  ],
+  "new_device_names": [
+    "HMD - Rise"
+  ],
+  "updated_at": "2026-12-06 04:33 UTC"
 }
