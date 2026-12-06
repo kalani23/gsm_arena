@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 87,
+  "brands_checked": 96,
   "brands_total": 127,
-  "current_brand": "Prestigio",
+  "current_brand": "Sewon",
   "new_devices_found": 2,
   "new_device_urls": [
     "https://www.gsmarena.com/hmd_rise-15113.php",
@@ -12,5 +12,5 @@
     "HMD - Rise",
     "Oppo - Pad 6 F"
   ],
-  "updated_at": "2026-12-06 04:45 UTC"
+  "updated_at": "2026-12-06 04:51 UTC"
 }
