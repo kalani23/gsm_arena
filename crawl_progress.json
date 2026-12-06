@@ -1,16 +1,18 @@
 {
   "status": "running",
-  "brands_checked": 96,
+  "brands_checked": 114,
   "brands_total": 127,
-  "current_brand": "Sewon",
-  "new_devices_found": 2,
+  "current_brand": "verykool",
+  "new_devices_found": 3,
   "new_device_urls": [
     "https://www.gsmarena.com/hmd_rise-15113.php",
-    "https://www.gsmarena.com/oppo_pad_6_f-15114.php"
+    "https://www.gsmarena.com/oppo_pad_6_f-15114.php",
+    "https://www.gsmarena.com/ulefone_armor_pad_4-15116.php"
   ],
   "new_device_names": [
     "HMD - Rise",
-    "Oppo - Pad 6 F"
+    "Oppo - Pad 6 F",
+    "Ulefone - Armor Pad 4"
   ],
-  "updated_at": "2026-12-06 04:51 UTC"
+  "updated_at": "2026-12-06 05:01 UTC"
 }
