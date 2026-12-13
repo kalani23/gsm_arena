@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 56,
+  "brands_checked": 65,
   "brands_total": 127,
-  "current_brand": "Lenovo",
+  "current_brand": "Modu",
   "new_devices_found": 3,
   "new_device_urls": [
     "https://www.gsmarena.com/cubot_megapad_air-15125.php",
@@ -14,5 +14,5 @@
     "itel - A300X",
     "Lava - Bold N4"
   ],
-  "updated_at": "2026-12-13 10:43 UTC"
+  "updated_at": "2026-12-13 10:49 UTC"
 }
