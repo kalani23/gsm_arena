@@ -1,14 +1,18 @@
 {
   "status": "running",
-  "brands_checked": 33,
+  "brands_checked": 56,
   "brands_total": 127,
-  "current_brand": "Garmin-Asus",
-  "new_devices_found": 1,
+  "current_brand": "Lenovo",
+  "new_devices_found": 3,
   "new_device_urls": [
-    "https://www.gsmarena.com/cubot_megapad_air-15125.php"
+    "https://www.gsmarena.com/cubot_megapad_air-15125.php",
+    "https://www.gsmarena.com/itel_a300x-15121.php",
+    "https://www.gsmarena.com/lava_bold_n4_5g-15120.php"
   ],
   "new_device_names": [
-    "Cubot - MegaPad Air"
+    "Cubot - MegaPad Air",
+    "itel - A300X",
+    "Lava - Bold N4"
   ],
-  "updated_at": "2026-12-13 10:38 UTC"
+  "updated_at": "2026-12-13 10:43 UTC"
 }
