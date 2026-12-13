@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 94,
+  "brands_checked": 110,
   "brands_total": 127,
-  "current_brand": "Samsung",
+  "current_brand": "Ulefone",
   "new_devices_found": 5,
   "new_device_urls": [
     "https://www.gsmarena.com/cubot_megapad_air-15125.php",
@@ -18,5 +18,5 @@
     "Oppo - Pad Go 2r",
     "Oscal - Flow 2"
   ],
-  "updated_at": "2026-12-13 11:10 UTC"
+  "updated_at": "2026-12-13 11:16 UTC"
 }
