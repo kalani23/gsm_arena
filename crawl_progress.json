@@ -1,29 +1,10 @@
 {
-  "status": "complete",
-  "brands_checked": 127,
-  "brands_total": 127,
-  "new_devices_found": 9,
-  "new_device_names": [
-    "Cubot - MegaPad Air",
-    "itel - A300X",
-    "Lava - Bold N4",
-    "Oppo - Pad Go 2r",
-    "Oscal - Flow 2",
-    "vivo - iQOO 16s",
-    "vivo - Y32",
-    "Xiaomi - 18",
-    "Xiaomi - Watch 6"
-  ],
-  "new_device_urls": [
-    "https://www.gsmarena.com/cubot_megapad_air-15125.php",
-    "https://www.gsmarena.com/itel_a300x-15121.php",
-    "https://www.gsmarena.com/lava_bold_n4_5g-15120.php",
-    "https://www.gsmarena.com/oppo_pad_go_2r-15117.php",
-    "https://www.gsmarena.com/oscal_flow_2-15123.php",
-    "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
-    "https://www.gsmarena.com/vivo_y32_5g-15122.php",
-    "https://www.gsmarena.com/xiaomi_18_5g-15118.php",
-    "https://www.gsmarena.com/xiaomi_watch_6-15124.php"
-  ],
-  "updated_at": "2026-12-13 11:32 UTC"
+  "status": "running",
+  "brands_checked": 17,
+  "brands_total": 128,
+  "current_brand": "Bosch",
+  "new_devices_found": 0,
+  "new_device_urls": [],
+  "new_device_names": [],
+  "updated_at": "2026-12-20 02:34 UTC"
 }
