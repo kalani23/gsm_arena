@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 94,
+  "brands_checked": 99,
   "brands_total": 128,
-  "current_brand": "Sagem",
+  "current_brand": "Siemens",
   "new_devices_found": 22,
   "new_device_urls": [
     "https://www.gsmarena.com/hotwav_x100_gt-15132.php",
@@ -48,5 +48,5 @@
     "OnePlus - Turbo 7 Pro",
     "OnePlus - Turbo 7"
   ],
-  "updated_at": "2026-12-20 03:25 UTC"
+  "updated_at": "2026-12-20 03:41 UTC"
 }
