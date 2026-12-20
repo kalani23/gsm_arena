@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 41,
+  "brands_checked": 56,
   "brands_total": 128,
-  "current_brand": "HP",
+  "current_brand": "LeEco",
   "new_devices_found": 20,
   "new_device_urls": [
     "https://www.gsmarena.com/hotwav_a18_pro_max-15130.php",
@@ -48,5 +48,5 @@
     "Hotwav - Hyper 8 Ultra",
     "Hotwav - Hyper 7S"
   ],
-  "updated_at": "2026-12-20 02:42 UTC"
+  "updated_at": "2026-12-20 02:44 UTC"
 }
