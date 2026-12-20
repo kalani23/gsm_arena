@@ -1,12 +1,10 @@
 {
   "status": "running",
-  "brands_checked": 66,
+  "brands_checked": 76,
   "brands_total": 128,
-  "current_brand": "Modu",
-  "new_devices_found": 20,
+  "current_brand": "OnePlus",
+  "new_devices_found": 22,
   "new_device_urls": [
-    "https://www.gsmarena.com/hotwav_a18_pro_max-15130.php",
-    "https://www.gsmarena.com/hotwav_a17_pro_max-15131.php",
     "https://www.gsmarena.com/hotwav_x100_gt-15132.php",
     "https://www.gsmarena.com/hotwav_x26_ultra-15133.php",
     "https://www.gsmarena.com/hotwav_x100_mecha-15134.php",
@@ -24,11 +22,11 @@
     "https://www.gsmarena.com/hotwav_hyper_8e-15150.php",
     "https://www.gsmarena.com/hotwav_hyper_8_pro_5g-15151.php",
     "https://www.gsmarena.com/hotwav_hyper_8_ultra_5g-15152.php",
-    "https://www.gsmarena.com/hotwav_hyper_7s_5g-15153.php"
+    "https://www.gsmarena.com/hotwav_hyper_7s_5g-15153.php",
+    "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
+    "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php"
   ],
   "new_device_names": [
-    "Hotwav - A18 Pro Max",
-    "Hotwav - A17 Pro Max",
     "Hotwav - X100 GT",
     "Hotwav - X26 Ultra",
     "Hotwav - X100 Mecha",
@@ -46,7 +44,9 @@
     "Hotwav - Hyper 8E",
     "Hotwav - Hyper 8 Pro",
     "Hotwav - Hyper 8 Ultra",
-    "Hotwav - Hyper 7S"
+    "Hotwav - Hyper 7S",
+    "OnePlus - Turbo 7 Pro",
+    "OnePlus - Turbo 7"
   ],
-  "updated_at": "2026-12-20 02:47 UTC"
+  "updated_at": "2026-12-20 03:10 UTC"
 }
