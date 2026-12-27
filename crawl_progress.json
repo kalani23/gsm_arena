@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 115,
+  "brands_checked": 121,
   "brands_total": 128,
-  "current_brand": "verykool",
+  "current_brand": "XCute",
   "new_devices_found": 24,
   "new_device_urls": [
     "https://www.gsmarena.com/hotwav_pad_15_pro-15176.php",
@@ -48,5 +48,5 @@
     "Oppo - Reno17 F",
     "Oppo - A7 Ultra"
   ],
-  "updated_at": "2026-12-27 05:02 UTC"
+  "updated_at": "2026-12-27 05:06 UTC"
 }
