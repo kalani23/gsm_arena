@@ -1,14 +1,52 @@
 {
   "status": "running",
-  "brands_checked": 36,
+  "brands_checked": 54,
   "brands_total": 128,
-  "current_brand": "Google",
-  "new_devices_found": 1,
+  "current_brand": "Kyocera",
+  "new_devices_found": 22,
   "new_device_urls": [
-    "https://www.gsmarena.com/cubot_u5-15178.php"
+    "https://www.gsmarena.com/honor_play11m_5g-15154.php",
+    "https://www.gsmarena.com/hotwav_pad_17_pro-15177.php",
+    "https://www.gsmarena.com/hotwav_pad_15_pro-15176.php",
+    "https://www.gsmarena.com/hotwav_hyper_7_pro_5g-15155.php",
+    "https://www.gsmarena.com/hotwav_hyper_7_5g-15156.php",
+    "https://www.gsmarena.com/hotwav_t7-15157.php",
+    "https://www.gsmarena.com/hotwav_t7s-15158.php",
+    "https://www.gsmarena.com/hotwav_t8-15159.php",
+    "https://www.gsmarena.com/hotwav_w11_pro-15160.php",
+    "https://www.gsmarena.com/hotwav_w11-15161.php",
+    "https://www.gsmarena.com/hotwav_tab_r12_pro-15166.php",
+    "https://www.gsmarena.com/hotwav_tab_r7_pro-15167.php",
+    "https://www.gsmarena.com/hotwav_r11_pro-15168.php",
+    "https://www.gsmarena.com/hotwav_r11-15175.php",
+    "https://www.gsmarena.com/hotwav_r10_pro-15169.php",
+    "https://www.gsmarena.com/hotwav_tab_r9_pro-15170.php",
+    "https://www.gsmarena.com/hotwav_tab_r9_pro_max_5g-15171.php",
+    "https://www.gsmarena.com/hotwav_r9_ultra_5g-15172.php",
+    "https://www.gsmarena.com/hotwav_r9_plus-15173.php",
+    "https://www.gsmarena.com/hotwav_r8-15174.php"
   ],
   "new_device_names": [
-    "Cubot - U5"
+    "Honor - Play11m",
+    "Hotwav - Pad 17 pro",
+    "Hotwav - Pad 15 pro",
+    "Hotwav - Hyper 7 Pro",
+    "Hotwav - Hyper 7",
+    "Hotwav - T7",
+    "Hotwav - T7S",
+    "Hotwav - T8",
+    "Hotwav - W11 Pro",
+    "Hotwav - W11",
+    "Hotwav - Tab R12 Pro",
+    "Hotwav - Tab R7 Pro",
+    "Hotwav - R11 Pro",
+    "Hotwav - R11",
+    "Hotwav - R10 Pro",
+    "Hotwav - Tab R9 Pro",
+    "Hotwav - Tab R9 Pro Max",
+    "Hotwav - R9 Ultra",
+    "Hotwav - R9 Plus",
+    "Hotwav - R8"
   ],
-  "updated_at": "2026-12-27 03:18 UTC"
+  "updated_at": "2026-12-27 03:42 UTC"
 }
