@@ -1,8 +1,8 @@
 {
   "status": "running",
-  "brands_checked": 58,
+  "brands_checked": 71,
   "brands_total": 128,
-  "current_brand": "LG",
+  "current_brand": "NIU",
   "new_devices_found": 22,
   "new_device_urls": [
     "https://www.gsmarena.com/honor_play11m_5g-15154.php",
@@ -48,5 +48,5 @@
     "Hotwav - R9 Plus",
     "Hotwav - R8"
   ],
-  "updated_at": "2026-12-27 03:50 UTC"
+  "updated_at": "2026-12-27 04:07 UTC"
 }
