@@ -1,12 +1,10 @@
 {
   "status": "running",
-  "brands_checked": 71,
+  "brands_checked": 84,
   "brands_total": 128,
-  "current_brand": "NIU",
-  "new_devices_found": 22,
+  "current_brand": "Parla",
+  "new_devices_found": 24,
   "new_device_urls": [
-    "https://www.gsmarena.com/honor_play11m_5g-15154.php",
-    "https://www.gsmarena.com/hotwav_pad_17_pro-15177.php",
     "https://www.gsmarena.com/hotwav_pad_15_pro-15176.php",
     "https://www.gsmarena.com/hotwav_hyper_7_pro_5g-15155.php",
     "https://www.gsmarena.com/hotwav_hyper_7_5g-15156.php",
@@ -24,11 +22,11 @@
     "https://www.gsmarena.com/hotwav_tab_r9_pro_max_5g-15171.php",
     "https://www.gsmarena.com/hotwav_r9_ultra_5g-15172.php",
     "https://www.gsmarena.com/hotwav_r9_plus-15173.php",
-    "https://www.gsmarena.com/hotwav_r8-15174.php"
+    "https://www.gsmarena.com/hotwav_r8-15174.php",
+    "https://www.gsmarena.com/oppo_reno17_f_5g-15180.php",
+    "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php"
   ],
   "new_device_names": [
-    "Honor - Play11m",
-    "Hotwav - Pad 17 pro",
     "Hotwav - Pad 15 pro",
     "Hotwav - Hyper 7 Pro",
     "Hotwav - Hyper 7",
@@ -46,7 +44,9 @@
     "Hotwav - Tab R9 Pro Max",
     "Hotwav - R9 Ultra",
     "Hotwav - R9 Plus",
-    "Hotwav - R8"
+    "Hotwav - R8",
+    "Oppo - Reno17 F",
+    "Oppo - A7 Ultra"
   ],
-  "updated_at": "2026-12-27 04:07 UTC"
+  "updated_at": "2026-12-27 04:24 UTC"
 }
