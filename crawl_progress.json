@@ -1,10 +1,14 @@
 {
   "status": "running",
-  "brands_checked": 6,
+  "brands_checked": 36,
   "brands_total": 128,
-  "current_brand": "Apple",
-  "new_devices_found": 0,
-  "new_device_urls": [],
-  "new_device_names": [],
-  "updated_at": "2026-12-27 03:06 UTC"
+  "current_brand": "Google",
+  "new_devices_found": 1,
+  "new_device_urls": [
+    "https://www.gsmarena.com/cubot_u5-15178.php"
+  ],
+  "new_device_names": [
+    "Cubot - U5"
+  ],
+  "updated_at": "2026-12-27 03:18 UTC"
 }
